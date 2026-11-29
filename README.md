@@ -1,6 +1,6 @@
 ### Hi, I'm Bikram 👋
 
-I work in systematic investing at a global quantitative asset manager, where I build research tools and frameworks for quantitative investment strategies. I studied at IISER Bhopal and I'm based in Bengaluru.
+I work in systematic investing at a global quantitative asset manager, where I build research tools and frameworks for quantitative investment strategies. I studied Physics at IISER Bhopal and I'm based in Bengaluru.
 
 In my own time I build open-source tools for researching Indian equities. Rigorous factor research needs point-in-time index membership, clean prices and fundamentals, and backtests free of survivorship and look-ahead bias, and for India that infrastructure is hard to find. These projects are my attempt to fill that gap:
 
